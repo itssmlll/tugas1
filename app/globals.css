@@ -1,0 +1,10 @@
+@import "tailwindcss"; /* Jika menggunakan Next.js v14/v15 dengan Tailwind v4 */
+
+/* Atau jika Next.js standar standar tanpa tailwind, tambahkan styling basic berikut: */
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  background-color: #f3f4f6;
+  margin: 0;
+  padding: 0;
+  color: #1f2937;
+}
